@@ -1,0 +1,17 @@
+export const REPORTS: { code: string; title: string; desc: string; group: "Keuangan" | "Kloter" | "Lapangan" | "Travel & kurs"; phase?: 3 }[] = [
+  { code: "R-01", title: "Laba Rugi", desc: "Pendapatan − HPP − beban operasional ± lain-lain, dengan perbandingan", group: "Keuangan" },
+  { code: "R-02", title: "Neraca", desc: "Aset = Kewajiban + Ekuitas per tanggal", group: "Keuangan" },
+  { code: "R-03", title: "Arus Kas", desc: "Metode langsung dari kas & bank, per jenis transaksi", group: "Keuangan" },
+  { code: "R-04", title: "Neraca Saldo", desc: "Saldo debit/kredit semua akun", group: "Keuangan" },
+  { code: "R-05", title: "Buku Besar", desc: "Mutasi per akun dengan saldo berjalan & mata uang asli", group: "Keuangan" },
+  { code: "R-06", title: "Laba per Kloter", desc: "Pendapatan, HPP per kategori, honor, laba, margin, biaya per pax", group: "Kloter" },
+  { code: "R-07", title: "Detail Kloter", desc: "Semua pengeluaran per kota & kategori untuk satu kloter", group: "Kloter" },
+  { code: "R-08", title: "Biaya per Kota & Kategori", desc: "Matriks kota × kategori, rata-rata per pax", group: "Kloter" },
+  { code: "R-09", title: "Mutasi Dompet", desc: "Mutasi dompet per orang", group: "Lapangan" },
+  { code: "R-10", title: "Saldo Dompet per Tanggal", desc: "Untuk pencocokan uang fisik", group: "Lapangan" },
+  { code: "R-12", title: "Rekap Honor", desc: "Hak, dibayar, sisa per penugasan", group: "Lapangan" },
+  { code: "R-14", title: "Pengeluaran Tanpa Nota", desc: "Daftar & persentase per orang", group: "Lapangan" },
+  { code: "R-11", title: "Piutang & Deposit per Travel", desc: "Piutang, deposit, diterima di muka", group: "Travel & kurs" },
+  { code: "R-13", title: "Selisih Kurs", desc: "7-1000 per tukar valuta & 7-2000 per revaluasi", group: "Travel & kurs" },
+  { code: "R-15", title: "Budget vs Realisasi", desc: "Costing sheet per kloter (Fase 3)", group: "Kloter", phase: 3 },
+]

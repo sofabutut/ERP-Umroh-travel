@@ -1,0 +1,13 @@
+{
+  "name": "4 Brothers – Aplikasi Lapangan",
+  "short_name": "4B Lapangan",
+  "description": "Dompet, pengeluaran, dan laporan PIC & muthowif",
+  "start_url": "/lapangan/beranda",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "lang": "id",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
